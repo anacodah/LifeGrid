@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeGrid - Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h2 class="nav-brand">LifeGrid</h2>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Habits</a>
+        <a href="analytics.html" class="nav-link active">Analytics</a>
+        <a href="game.html" class="nav-link">Quest</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <header class="header">
+      <div class="analytics-illustration"></div>
+    </header>
+
+    <div class="analytics-grid">
+      <div class="chart-card">
+        <h3 class="chart-title">Current Streaks</h3>
+        <canvas id="streaksChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3 class="chart-title">Completion Rate (Last 7 Days)</h3>
+        <canvas id="completionChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3 class="chart-title">Habit Overview</h3>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number" id="totalHabits">0</div>
+            <div class="stat-label">Total Habits</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="activeHabits">0</div>
+            <div class="stat-label">Active Today</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="longestStreak">0</div>
+            <div class="stat-label">Longest Streak</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="avgCompletion">0%</div>
+            <div class="stat-label">Avg Completion</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-card">
+        <h3 class="chart-title">Weekly Progress</h3>
+        <canvas id="weeklyChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="analytics.js"></script>
+</body>
+
+</html>

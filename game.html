@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeGrid - Quest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h2 class="nav-brand">LifeGrid</h2>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Habits</a>
+        <a href="analytics.html" class="nav-link">Analytics</a>
+        <a href="game.html" class="nav-link active">Quest</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <header class="header">
+      <div class="game-illustration"></div>
+      <h1 class="title">Quest</h1>
+      <p class="subtitle">Collect points, pick a character, and unlock badges.</p>
+    </header>
+
+    <div class="game-status">
+      <div class="status-card">
+        <div class="status-label">Points</div>
+        <div class="status-value" id="points-value">0</div>
+      </div>
+      <div class="status-card">
+        <div class="status-label">Character</div>
+        <div class="status-value" id="character-value">None</div>
+      </div>
+    </div>
+
+    <section class="character-section">
+      <h2 class="section-title">Choose your character</h2>
+      <div class="character-grid" id="character-grid"></div>
+    </section>
+
+    <section class="badge-section">
+      <h2 class="section-title">Badges</h2>
+      <div class="badge-grid" id="badge-grid"></div>
+      <p class="badge-note">Earn points and streaks to unlock more badges — keep the streak going!</p>
+    </section>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+
+</html>

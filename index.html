@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeGrid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <div class="decorative-blob"></div>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h2 class="nav-brand">LifeGrid</h2>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">Habits</a>
+        <a href="analytics.html" class="nav-link">Analytics</a>
+        <a href="game.html" class="nav-link">Quest</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <header class="header">
+      <div class="cute-illustration"></div>
+      <h1 class="title">LifeGrid</h1>
+      <p class="subtitle">Track your habits with soft, playful style.</p>
+      <div class="points-banner">
+        <span class="points-label">Points</span>
+        <span class="points-value" id="points-value">0</span>
+      </div>
+    </header>
+
+    <div class="add-habit-section">
+      <input type="text" id="habit-input" placeholder="Add a new habit..." class="habit-input">
+      <button id="add-habit-btn" class="btn-primary">Add Habit</button>
+    </div>
+
+    <div class="habits-container" id="habits-container">
+      <!-- Habits will be added here -->
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
